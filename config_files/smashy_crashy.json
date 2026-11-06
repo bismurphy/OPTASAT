@@ -1,0 +1,80 @@
+{
+    "Spacecraft_IDS": [
+        24946,
+        22675
+    ],
+    "start_time": [2009, 2, 10, 16, 55],
+    "central_geometry": [0, 0, 1, 1],
+    "modules": [
+        {
+            "source_file": "two_sat_dist_plot",
+            "initparams": {
+                "name": "MyPlot",
+                "x_timerange": 3600,
+                "sats": [24946, 22675],
+                "grid_x": 0,
+                "grid_y": 0,
+                "grid_w": 4,
+                "grid_h": 1,
+                "color": "#000000",
+                "self_update_ms": 1000
+            }
+        },
+        {
+            "source_file": "Timecontrol",
+            "initparams": {
+                "name": "TimeController",
+                "grid_x": 4,
+                "grid_y": 0,
+                "grid_w": 2,
+                "grid_h": 1,
+                "color": "#abcdef",
+                "self_update_ms": 1000
+            }
+        },
+        {
+            "source_file": "mapdot.mapdot",
+            "initparams": {
+                "name": "Mapview",
+                "grid_x": 3,
+                "grid_y": 1,
+                "grid_w": 3,
+                "grid_h": 3,
+                "self_update_ms": 500,
+                "SATS": [
+                    {
+                        "Name": "Iridium 33",
+                        "ID": 24946,
+                        "Color": "cyan"
+                    },
+                    {
+                        "Name": "Kosmos-2251",
+                        "ID": 22675,
+                        "Color": "orange"
+                    }
+                ]
+            }
+        },
+        {
+            "source_file": "beta_angle.beta_angle",
+            "initparams": {
+                "name": "Betaview",
+                "grid_x": 0,
+                "grid_y": 1,
+                "grid_w": 3,
+                "grid_h": 3,
+                "self_update_ms": 1000,
+                "SATS": [
+                    {
+                        "ID": 24946,
+                        "Color": "cyan"
+                    },
+                    {
+                        "ID": 22675,
+                        "Color": "orange"
+                    }
+                ]
+            }
+        }
+    ]
+}
